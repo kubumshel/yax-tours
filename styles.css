@@ -1,0 +1,75 @@
+/**
+Palette: 
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+*/
+
+#hero {
+    background-image: url('https://t4.ftcdn.net/jpg/15/41/29/49/360_F_1541294952_BqhVFFdsnuwIoNsJUTqJgSoJKkPLLXDY.jpg');
+    background-size: contain;
+    background-position: center;
+    color: #F1FAEE;
+    height: 200px;
+    padding: 50px;
+    
+    
+}
+.overlay {
+    background-color: rgba(51, 79, 118, 0.7); /* Semi-transparent dark blue overlay */
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block; /* Ensure the overlay only takes up as much space as its content */
+}
+
+body {
+    margin: 10px 20px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    
+}
+
+.locations {
+    padding: 50px auto;
+    background-color:rgb(195, 243, 243);
+    
+
+}
+.attractions {
+    display: flex;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 100px;
+        
+}
+
+img {
+    width: 180px;
+    height: 150px;
+    padding: 20px;
+    border-radius: 50px;
+}
+
+.guide {
+    margin: auto;
+    padding: 20px;
+    background-color: aliceblue;
+}
+#card {
+    background-color: #b8d4ab;
+    border-bottom: 20px solid #457B9D;
+    border-radius: 10px;
+        
+    padding-bottom: 30px;/* Add padding inside the card */
+    display: flex; /* Use flexbox to align items horizontally */
+    justify-content: space-around;/* Add space around the child elements */
+    width: 400px; /* Set a fixed width for the card */
+    margin-left: auto; /* Center the card horizontally */
+    margin-right: auto; /* Center the card horizontally */
+}
+
